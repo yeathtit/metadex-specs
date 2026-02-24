@@ -1,0 +1,15 @@
+{
+  "name": "internal-specs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "lint": "prettier --check 'docs/**/*.md'",
+    "format": "prettier --write 'docs/**/*.md'"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.1"
+  }
+}
